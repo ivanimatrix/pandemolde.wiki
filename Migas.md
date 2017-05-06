@@ -43,4 +43,10 @@ Para crear un controlador, ocupamos el comando `controller::nombre_modulo/nombre
 ~~~
 $ php migas controller::Usuarios/Listado
 ~~~
-Así, estamos creando el controlador **Listado.php**, que se ubicaría dentro de la carpeta `controllers`, en el módulo **Usuarios**
+Así, estamos creando el controlador `Listado.php`, que se ubicaría dentro de la carpeta `controllers`, en el módulo **Usuarios**
+
+También, podemos indicar los métodos(actions) que tendrá nuestro controlador, agregando el parámetro `actions::action1,action2[,actionN]`
+~~~
+$ php migas controller::Usuarios/Registro actions::index,guardarRegistro,eliminarRegistro
+~~
+Esto, crearía el controlador `Registro.php` con los métodos `index()`, `guardarRegistro()` y `eliminarRegistro()`
