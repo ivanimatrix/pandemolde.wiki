@@ -17,3 +17,23 @@ Para comenzar nuestro proyecto o aplicación, utilizamos el comando `app::create
 $ php migas app::create
 ~~~
 Con esto, se crearán los directorios correspondientes para empezar a desarrollar el proyecto
+
+## Crear módulo
+El comando para crear un controlador es `module::nombre_modulo`
+~~~
+$ php migas module::Usuarios
+~~~
+Se crea de esta manera el módulo **Usuarios**. Y la estructura de carpetas quedaría
+~~~
+app/
+    Usuarios/
+        assets/
+            img/
+            js/
+            css/
+            others/
+        controllers/
+        entities/
+        libraries/
+        views/
+~~~
