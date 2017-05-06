@@ -19,21 +19,28 @@ $ php migas app::create
 Con esto, se crearán los directorios correspondientes para empezar a desarrollar el proyecto
 
 ## Crear módulo
-El comando para crear un controlador es `module::nombre_modulo`
+El comando para crear un módulo es `module::nombre_modulo`
 ~~~
 $ php migas module::Usuarios
 ~~~
 Se crea de esta manera el módulo **Usuarios**. Y la estructura de carpetas quedaría
 ~~~
 app/
-    Usuarios/
-        assets/
-            img/
-            js/
-            css/
-            others/
-        controllers/
-        entities/
-        libraries/
-        views/
+  Usuarios/
+    assets/
+      img/
+      js/
+      css/
+      others/
+    controllers/
+    entities/
+    libraries/
+    views/
 ~~~
+
+## Crear controlador
+Para crear un controlador, ocupamos el comando `controller::nombre_modulo/nombre_controlador`
+~~~
+$ php migas controller::Usuarios/Listado
+~~~
+Así, estamos creando el controlador **Listado.php**, que se ubicaría dentro de la carpeta `controllers`, en el módulo **Usuarios**
