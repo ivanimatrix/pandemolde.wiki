@@ -10,3 +10,10 @@ Windows:
 ~~~
 C:\path\to\php.exe migas
 ~~~
+
+## Crear proyecto
+Para comenzar nuestra proyecto o aplicación, utilizamos el comando `app::create`
+~~~
+$ php migas app::create
+~~~
+Con esto, se crearán los directorios correspondientes para empezar a desarrollar el proyecto
