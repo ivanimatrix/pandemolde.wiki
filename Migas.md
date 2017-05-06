@@ -12,7 +12,7 @@ C:\path\to\php.exe migas
 ~~~
 
 ## Crear proyecto
-Para comenzar nuestra proyecto o aplicación, utilizamos el comando `app::create`
+Para comenzar nuestro proyecto o aplicación, utilizamos el comando `app::create`
 ~~~
 $ php migas app::create
 ~~~
