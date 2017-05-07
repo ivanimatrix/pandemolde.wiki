@@ -76,7 +76,7 @@ class Listado extends \pan\Controller{
 
 }
 ~~~
-Si deseas que el controlador se cree con un comentario inicial, debes agregar el parámetros `comment` y un texto, entre comillas:
+Si deseas que el controlador se cree con un comentario inicial, debes agregar el parámetro `comment` y un texto, entre comillas:
 ~~~
 $ php migas controller::Usuarios/InformacionUsuario comment::"Este controlador maneja la informacion de los usuarios"
 ~~~
