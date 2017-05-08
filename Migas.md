@@ -80,3 +80,15 @@ Si deseas que el controlador se cree con un comentario inicial, debes agregar el
 ~~~
 $ php migas controller::Usuarios/InformacionUsuario comment::"Este controlador maneja la informacion de los usuarios"
 ~~~
+Y el controlador se crearía como:
+~~~
+<?php
+/** Este controlador maneja la informacion de los usuarios **/
+
+class InformacionUsuario extends \pan\Controller{
+    
+    public function __construct(){
+        parent::__construct();
+    }
+}
+~~~
